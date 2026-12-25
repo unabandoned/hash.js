@@ -2,7 +2,6 @@
   "name": "@unabandoned/hash.js",
   "version": "1.4.2",
   "files": [
-    "CHANGELOG.md",
     "lib"
   ],
   "description": "Various hash functions that could be run by both browser and node",

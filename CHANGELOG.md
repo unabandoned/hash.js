@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.4.3](https://github.com/unabandoned/hash.js/compare/hash.js-v1.4.2...hash.js-v1.4.3) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#37](https://github.com/unabandoned/hash.js/issues/37)) ([6be5c5e](https://github.com/unabandoned/hash.js/commit/6be5c5e6f8ae8c2c547b0f5c48c2752335c11b1b))
+
 ## [1.4.2](https://github.com/unabandoned/hash.js/compare/hash.js-v1.4.1...hash.js-v1.4.2) (2026-09-23)
 
 
